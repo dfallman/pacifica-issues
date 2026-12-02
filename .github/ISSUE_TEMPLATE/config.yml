@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/dfallman/pacifica-issues/security/advisories/new
+    about: Privately, rather than in a public issue.
+  - name: Support Pacifica
+    url: https://snoigt.com/pacifica/support
+    about: Pacifica is free. You can support its development here.

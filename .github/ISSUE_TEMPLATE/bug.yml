@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in Pacifica doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Issues here are public, so leave out anything private, such as clipboard contents or file paths.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: The steps, as exactly as you can. If it only happens sometimes, say so.
+      placeholder: |
+        1. Press ⌥Space
+        2. Type …
+        3. Press Return
+  - type: input
+    id: pacifica
+    attributes:
+      label: Pacifica version
+      description: From Settings › About.
+      placeholder: 0.1.28 (build 29)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: From the Apple menu › About This Mac.
+      placeholder: macOS 27.1
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots, other launchers or utilities you run, or anything you've noticed. Check screenshots for anything private first.
